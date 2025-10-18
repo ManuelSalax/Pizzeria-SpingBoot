@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Control</title>
+    <link rel="stylesheet" th:href="@{/css/dashboard.css}">
+</head>
+<body>
+<header class="header">
+    <h1>Panel de Control</h1>
+    <nav class="nav">
+        <a th:href="@{/}" class="nav-item active">Inicio</a>
+        <a th:href="@{/login}" class="nav-item logout">Cerrar sesión</a>
+    </nav>
+</header>
+
+<main class="dashboard-main">
+    <section class="welcome">
+        <h2>Bienvenido, <span th:text="${#authentication.name}">Usuario</span> 👋</h2>
+        <p>Has iniciado sesión correctamente. Usa el menú superior para navegar.</p>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h3>Usuarios Activos</h3>
+            <p>124</p>
+        </div>
+        <div class="card">
+            <h3>Pedidos</h3>
+            <p>58</p>
+        </div>
+        <div class="card">
+            <h3>Ingresos</h3>
+            <p>$1,240,000</p>
+        </div>
+    </section>
+
+    <section class="info">
+        <h2>Resumen General</h2>
+        <p>
+            Este panel te permite visualizar información del sistema,
+            estadísticas y accesos rápidos a las principales funciones.
+        </p>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2025 Tu Aplicación | Diseñado por Jonier,Estefania,Juan y Maria</p>
+</footer>
+</body>
+</html>

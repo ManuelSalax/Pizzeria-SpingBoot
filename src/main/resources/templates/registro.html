@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="login-container">
+    <h2>Crear Cuenta</h2>
+
+    <form th:action="@{/registrar}" method="post">
+        <label>Nombre de Usuario</label>
+        <input type="text" name="nombreUsuario" required>
+
+        <label>Contraseña</label>
+        <input type="password" name="password" required>
+
+        <label>Rol</label>
+        <select name="rol" required>
+            <option value="ROLE_ADMIN">Administrador</option>
+            <option value="ROLE_USER">Usuario</option>
+        </select>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+    <div class="link">
+        <p>¿Ya tienes una cuenta? <a th:href="@{/login}">Inicia sesión</a></p>
+    </div>
+</div>
+</body>
+</html>

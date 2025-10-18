@@ -1,0 +1,179 @@
+/* 🎨 Estilo para la Página del Menú - Pizzería Don Salas 🍕 */
+
+:root {
+    --primary: #d42d2d;
+    --primary-dark: #a61d1d;
+    --secondary: #f4b400;
+    --secondary-dark: #e09e00;
+    --background: #fff5e6;
+    --white: #fff;
+    --radius: 14px;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    --font: 'Poppins', sans-serif;
+}
+
+/* ----- RESET ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ----- BODY ----- */
+body {
+    font-family: var(--font);
+    background: var(--background);
+    color: #2b2b2b;
+}
+
+/* ----- NAVBAR ----- */
+.navbar {
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: var(--shadow);
+}
+
+.navbar h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    color: var(--white);
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--secondary);
+}
+
+.logout {
+    background: var(--secondary);
+    color: var(--primary-dark);
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    font-weight: 600;
+}
+
+/* ----- MENÚ SECTION ----- */
+.menu-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.menu-section h2 {
+    color: var(--primary-dark);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.menu-item {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    border-radius: var(--radius);
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.menu-item p {
+    color: #444;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    display: inline-block;
+    background: var(--secondary);
+    color: var(--primary-dark);
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: var(--radius);
+}
+
+/* ----- NOSOTROS ----- */
+.about-section {
+    background: var(--white);
+    padding: 60px 20px;
+    margin-top: 40px;
+    box-shadow: var(--shadow);
+}
+
+.about-section h2 {
+    text-align: center;
+    color: var(--primary-dark);
+    margin-bottom: 30px;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-content .text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-content .text h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.about-content .text p {
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.about-content .image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* ----- FOOTER ----- */
+.footer {
+    background: var(--primary-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

@@ -1,0 +1,4 @@
+admin,admin123,ROLE_ADMIN
+juan,juan123,ROLE_USER
+maria,maria123,ROLE_USER
+jonier,jonier09,ROLE_ADMIN

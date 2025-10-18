@@ -1,0 +1,155 @@
+/* 🌐 Estilos Globales - Tema Pizzería 🍕
+   Autor: Manuel Salas
+   Fecha: 2025
+*/
+
+/* -------- RESET -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -------- VARIABLES -------- */
+:root {
+    --primary: #d42d2d;        /* Rojo pizza */
+    --primary-dark: #a61d1d;   /* Rojo oscuro */
+    --secondary: #f4b400;      /* Amarillo queso */
+    --secondary-dark: #e09e00; /* Amarillo intenso */
+    --background: #fff5e6;     /* Fondo cálido */
+    --text: #2b2b2b;
+    --white: #ffffff;
+    --radius: 14px;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    --font-main: 'Poppins', sans-serif;
+}
+
+/* -------- BODY -------- */
+body {
+    font-family: var(--font-main);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+}
+
+/* -------- CONTENEDORES -------- */
+.container, 
+.login-container, 
+.register-container {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 40px 35px;
+    width: 400px;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+    position: relative;
+}
+
+h1, h2 {
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+h2::after {
+    content: "🍕";
+    margin-left: 5px;
+}
+
+/* -------- FORMULARIOS -------- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    text-align: left;
+    font-weight: 600;
+    color: #444;
+}
+
+input, select, textarea {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+    outline: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 8px rgba(212, 45, 45, 0.3);
+}
+
+/* -------- BOTONES -------- */
+button {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius);
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(212, 45, 45, 0.3);
+}
+
+button:hover {
+    background: var(--secondary);
+    color: var(--text);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* -------- ENLACES -------- */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* -------- MENSAJES -------- */
+.alert {
+    padding: 12px;
+    border-radius: var(--radius);
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.alert.error {
+    background: #ffe6e6;
+    color: #a60000;
+    border: 1px solid #a60000;
+}
+
+.alert.success {
+    background: #e9ffe6;
+    color: #1a6600;
+    border: 1px solid #1a6600;
+}
+
+/* -------- UTILIDADES -------- */
+.text-center { text-align: center; }
+.mt-2 { margin-top: 10px; }
+.mt-3 { margin-top: 20px; }
+
+/* -------- ANIMACIONES -------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

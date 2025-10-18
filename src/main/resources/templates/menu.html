@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Pizzería</title>
+    <link rel="stylesheet" th:href="@{/css/menu.css}">
+</head>
+<body>
+    <!-- 🔝 Encabezado -->
+    <header class="navbar">
+        <h1>🍕  Pizzería Dulce Rebanada  </h1>
+        <nav>
+            <a href="#menu">Menú</a>
+            <a href="#nosotros">Nosotros</a>
+            <a th:href="@{/logout}" class="logout">Cerrar sesión</a>
+        </nav>
+    </header>
+
+    <!-- 🍕 Sección de Menú -->
+    <section id="menu" class="menu-section">
+        <h2>Nuestro Menú</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img th:src="@{/img/Pizza1.jpg}" alt="Pizza Margarita">
+                <h3>Pizza Margarita</h3>
+                <p>Salsa de tomate, mozzarella fresca y hojas de albahaca.</p>
+                <span class="price">$24.900</span>
+            </div>
+            <div class="menu-item">
+                <img th:src="@{/img/Pizza2.jpg}" alt="Pizza Pepperoni">
+                <h3>Pizza Pepperoni</h3>
+                <p>Clásica con rodajas de pepperoni y extra queso.</p>
+                <span class="price">$27.500</span>
+            </div>
+            <div class="menu-item">
+                <img th:src="@{/img/Pizza3.jpg}" alt="Pizza Hawaiana">
+                <h3>Pizza Hawaiana</h3>
+                <p>Jamón, piña, mozzarella y un toque dulce irresistible.</p>
+                <span class="price">$26.000</span>
+            </div>
+            <div class="menu-item">
+                <img th:src="@{/img/Pizza4.jpg}" alt="Pizza Cuatro Quesos">
+                <h3>Pizza Cuatro Quesos</h3>
+                <p>Mezcla de mozzarella, gorgonzola, parmesano y cheddar.</p>
+                <span class="price">$29.000</span>
+            </div>
+            <div class="menu-item">
+                <img th:src="@{/img/Pizza5.jpg}" alt="Pizza Vegetariana">
+                <h3>Pizza Vegetariana</h3>
+                <p>Tomate, pimentón, champiñones, cebolla y aceitunas.</p>
+                <span class="price">$25.500</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 👨‍🍳 Sección "Nosotros" -->
+    <section id="nosotros" class="about-section">
+        <h2>Sobre Nosotros</h2>
+        <div class="about-content">
+            <div class="text">
+                <h3>¿Quiénes Somos?</h3>
+                <p>Somos una pizzería artesanal con más de 10 años de experiencia en la creación de sabores únicos. En <b>Pizzería Dulce Rebanada</b> creemos en la calidad, la pasión por la cocina y la felicidad que solo una buena pizza puede dar.</p>
+
+                <h3>Misión</h3>
+                <p>Brindar experiencias gastronómicas únicas, ofreciendo pizzas elaboradas con ingredientes frescos, atención cálida y un ambiente familiar.</p>
+
+                <h3>Visión</h3>
+                <p>Ser reconocidos como la pizzería artesanal líder en nuestra ciudad, destacándonos por la calidad, innovación y amor en cada preparación.</p>
+            </div>
+            <div class="image">
+                <img th:src="@{/img/Pizza1.jpg}" alt="Nosotros">
+            </div>
+        </div>
+    </section>
+
+    <!-- ⚙️ Footer -->
+    <footer class="footer">
+        <p>© 2025 Pizzería Dulce Rebanada | Hecho con ❤️ por Jonier,Estefania,Juan y Maria</p>
+    </footer>
+</body>
+</html>
